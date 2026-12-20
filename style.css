@@ -62,6 +62,7 @@ img {
     border-radius: 8px;
     box-shadow: 0 4px 12px red;
     box-shadow: 0 6px 6px 0 rgba(193, 52, 52, 0.5);
+    align-items: center;
 }
 
 
